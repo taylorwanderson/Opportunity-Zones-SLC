@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salt Lake City Opportunity Zones — Building Salt Lake</title>
+<style>
+/* required styles */
+.leaflet-pane,.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile-container,.leaflet-pane>svg,.leaflet-pane>canvas,.leaflet-zoom-box,.leaflet-image-layer,.leaflet-layer{position:absolute;left:0;top:0}.leaflet-container{overflow:hidden}.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-user-drag:none}.leaflet-tile::selection{background:transparent}.leaflet-safari .leaflet-tile{image-rendering:-webkit-optimize-contrast}.leaflet-safari .leaflet-tile-container{width:1600px;height:1600px;-webkit-transform-origin:0 0}.leaflet-marker-icon,.leaflet-marker-shadow{display:block}.leaflet-container .leaflet-overlay-pane svg{max-width:none!important;max-height:none!important}.leaflet-container .leaflet-marker-pane img,.leaflet-container .leaflet-shadow-pane img,.leaflet-container .leaflet-tile-pane img,.leaflet-container img.leaflet-image-layer,.leaflet-container .leaflet-tile{max-width:none!important;max-height:none!important;width:auto;padding:0}.leaflet-container img.leaflet-tile{mix-blend-mode:plus-lighter}.leaflet-container.leaflet-touch-zoom{-ms-touch-action:pan-x pan-y;touch-action:pan-x pan-y}.leaflet-container.leaflet-touch-drag{-ms-touch-action:pinch-zoom;touch-action:none;touch-action:pinch-zoom}.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom{-ms-touch-action:none;touch-action:none}.leaflet-container{-webkit-tap-highlight-color:transparent}.leaflet-container a{-webkit-tap-highlight-color:rgba(51,181,229,0.4)}.leaflet-tile{filter:inherit;visibility:hidden}.leaflet-tile-loaded{visibility:inherit}.leaflet-zoom-box{width:0;height:0;-moz-box-sizing:border-box;box-sizing:border-box;z-index:800}.leaflet-overlay-pane svg{-moz-user-select:none}.leaflet-pane{z-index:400}.leaflet-tile-pane{z-index:200}.leaflet-overlay-pane{z-index:400}.leaflet-shadow-pane{z-index:500}.leaflet-marker-pane{z-index:600}.leaflet-tooltip-pane{z-index:650}.leaflet-popup-pane{z-index:700}.leaflet-map-pane canvas{z-index:100}.leaflet-map-pane svg{z-index:200}.leaflet-vml-shape{width:1px;height:1px}.lvml{behavior:url(#default#VML);display:inline-block;position:absolute}.leaflet-control{position:relative;z-index:800;pointer-events:visiblePainted;pointer-events:auto}.leaflet-top,.leaflet-bottom{position:absolute;z-index:1000;pointer-events:none}.leaflet-top{top:0}.leaflet-right{right:0}.leaflet-bottom{bottom:0}.leaflet-left{left:0}.leaflet-control{float:left;clear:both}.leaflet-right .leaflet-control{float:right}.leaflet-top .leaflet-control{margin-top:10px}.leaflet-bottom .leaflet-control{margin-bottom:10px}.leaflet-left .leaflet-control{margin-left:10px}.leaflet-right .leaflet-control{margin-right:10px}.leaflet-fade-anim .leaflet-popup{opacity:0;-webkit-transition:opacity .2s linear;-moz-transition:opacity .2s linear;transition:opacity .2s linear}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1}.leaflet-zoom-animated{-webkit-transform-origin:0 0;-ms-transform-origin:0 0;transform-origin:0 0}svg.leaflet-zoom-animated{will-change:transform}.leaflet-zoom-anim .leaflet-zoom-animated{-webkit-transition:-webkit-transform .25s cubic-bezier(0,0,.25,1);-moz-transition:-moz-transform .25s cubic-bezier(0,0,.25,1);transition:transform .25s cubic-bezier(0,0,.25,1)}.leaflet-zoom-anim .leaflet-tile,.leaflet-pan-anim .leaflet-tile{-webkit-transition:none;-moz-transition:none;transition:none}.leaflet-zoom-anim .leaflet-zoom-hide{visibility:hidden}.leaflet-interactive{cursor:pointer}.leaflet-grab{cursor:-webkit-grab;cursor:-moz-grab;cursor:grab}.leaflet-crosshair,.leaflet-crosshair .leaflet-interactive{cursor:crosshair}.leaflet-popup-pane,.leaflet-control{cursor:auto}.leaflet-dragging .leaflet-grab,.leaflet-dragging .leaflet-grab .leaflet-interactive,.leaflet-dragging .leaflet-marker-draggable{cursor:move;cursor:-webkit-grabbing;cursor:-moz-grabbing;cursor:grabbing}.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-image-layer,.leaflet-pane>svg path,.leaflet-tile-container{pointer-events:none}.leaflet-marker-icon.leaflet-interactive,.leaflet-image-layer.leaflet-interactive,.leaflet-pane>svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:visiblePainted;pointer-events:auto}.leaflet-container{background:#ddd;outline-offset:1px}.leaflet-container a{color:#0078A8}.leaflet-zoom-box{border:2px dotted #38f;background:rgba(255,255,255,0.5)}.leaflet-container{font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;font-size:12px;font-size:.75rem;line-height:1.5}.leaflet-bar{box-shadow:0 1px 5px rgba(0,0,0,.65);border-radius:4px}.leaflet-bar a{background-color:#fff;border-bottom:1px solid #ccc;width:26px;height:26px;line-height:26px;display:block;text-align:center;text-decoration:none;color:black}.leaflet-bar a,.leaflet-control-layers-toggle{background-position:50% 50%;background-repeat:no-repeat;display:block}.leaflet-bar a:hover,.leaflet-bar a:focus{background-color:#f4f4f4}.leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px;border-bottom:none}.leaflet-bar a.leaflet-disabled{cursor:default;background-color:#f4f4f4;color:#bbb}.leaflet-touch .leaflet-bar a{width:30px;height:30px;line-height:30px}.leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:2px;border-top-right-radius:2px}.leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:2px;border-bottom-right-radius:2px}.leaflet-control-zoom-in,.leaflet-control-zoom-out{font:bold 18px 'Lucida Console',Monaco,monospace;text-indent:1px}.leaflet-touch .leaflet-control-zoom-in,.leaflet-touch .leaflet-control-zoom-out{font-size:22px}.leaflet-control-layers{box-shadow:0 1px 5px rgba(0,0,0,.4);background:#fff;border-radius:5px}.leaflet-control-layers-toggle{background-image:url(images/layers.png);width:36px;height:36px}.leaflet-retina .leaflet-control-layers-toggle{background-image:url(images/layers-2x.png);background-size:26px 26px}.leaflet-touch .leaflet-control-layers-toggle{width:44px;height:44px}.leaflet-control-layers .leaflet-control-layers-list,.leaflet-control-layers-expanded .leaflet-control-layers-toggle{display:none}.leaflet-control-layers-expanded .leaflet-control-layers-list{display:block;position:relative}.leaflet-control-layers-expanded{padding:6px 10px 6px 6px;color:#333;background:#fff}.leaflet-control-layers-scrollbar{overflow-y:scroll;overflow-x:hidden;padding-right:5px}.leaflet-control-layers-selector{margin-top:2px;position:relative;top:1px}.leaflet-control-layers label{display:block;font-size:13px;font-size:1.08333em}.leaflet-control-layers-separator{height:0;border-top:1px solid #ddd;margin:5px -10px 5px -6px}.leaflet-default-icon-path{background-image:url(images/marker-icon.png)}.leaflet-container .leaflet-control-attribution{background:#fff;background:rgba(255,255,255,.8);margin:0}.leaflet-control-attribution,.leaflet-control-scale-line{padding:0 5px;color:#333;line-height:1.4}.leaflet-control-attribution a{text-decoration:none}.leaflet-control-attribution a:hover,.leaflet-control-attribution a:focus{text-decoration:underline}.leaflet-attribution-flag{display:inline!important;vertical-align:baseline!important;width:1em;height:.6669em}.leaflet-left .leaflet-control-scale{margin-left:5px}.leaflet-bottom .leaflet-control-scale{margin-bottom:5px}.leaflet-control-scale-line{border:2px solid #777;border-top:none;line-height:1.1;padding:2px 5px 1px;white-space:nowrap;-moz-box-sizing:border-box;box-sizing:border-box;background:rgba(255,255,255,.8);text-shadow:1px 1px #fff}.leaflet-control-scale-line:not(:first-child){border-top:2px solid #777;border-bottom:none;margin-top:-2px}.leaflet-control-scale-line:not(:first-child):not(:last-child){border-bottom:2px solid #777}.leaflet-touch .leaflet-control-attribution,.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{box-shadow:none}.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{border:2px solid rgba(0,0,0,.2);background-clip:padding-box}.leaflet-popup{position:absolute;text-align:center;margin-bottom:20px}.leaflet-popup-content-wrapper{padding:1px;text-align:left;border-radius:12px}.leaflet-popup-content{margin:13px 24px 13px 20px;line-height:1.3;font-size:13px;font-size:1.08333em;min-height:1px}.leaflet-popup-content p{margin:17px 0;margin:1.3em 0}.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none}.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;pointer-events:auto;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg)}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:white;color:#333;box-shadow:0 3px 14px rgba(0,0,0,.4)}.leaflet-container a.leaflet-popup-close-button{position:absolute;top:0;right:0;border:none;text-align:center;width:24px;height:24px;font:16px/24px Tahoma,Verdana,sans-serif;color:#757575;text-decoration:none;background:transparent}.leaflet-container a.leaflet-popup-close-button:hover,.leaflet-container a.leaflet-popup-close-button:focus{color:#585858}.leaflet-popup-scrolled{overflow:auto}.leaflet-oldie .leaflet-popup-content-wrapper{-ms-zoom:1}.leaflet-oldie .leaflet-popup-tip{width:24px;margin:0 auto;-ms-filter:"progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678, M12=0.70710678, M21=-0.70710678, M22=0.70710678)";filter:progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678,M12=0.70710678,M21=-0.70710678,M22=0.70710678)}.leaflet-oldie .leaflet-control-zoom,.leaflet-oldie .leaflet-control-layers,.leaflet-oldie .leaflet-popup-content-wrapper,.leaflet-oldie .leaflet-popup-tip{border:1px solid #999}.leaflet-div-icon{background:#fff;border:1px solid #666}.leaflet-tooltip{position:absolute;padding:6px;background-color:#fff;border:1px solid #fff;border-radius:3px;color:#222;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}.leaflet-tooltip.leaflet-interactive{cursor:pointer;pointer-events:auto}.leaflet-tooltip-top:before,.leaflet-tooltip-bottom:before,.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{position:absolute;pointer-events:none;border:6px solid transparent;background:transparent;content:""}.leaflet-tooltip-bottom{margin-top:6px}.leaflet-tooltip-top{margin-top:-6px}.leaflet-tooltip-bottom:before,.leaflet-tooltip-top:before{left:50%;margin-left:-6px}.leaflet-tooltip-top:before{bottom:0;margin-bottom:-12px;border-top-color:#fff}.leaflet-tooltip-bottom:before{top:0;margin-top:-12px;margin-left:-6px;border-bottom-color:#fff}.leaflet-tooltip-left{margin-left:-6px}.leaflet-tooltip-right{margin-left:6px}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{top:50%;margin-top:-6px}.leaflet-tooltip-left:before{right:0;margin-right:-12px;border-left-color:#fff}.leaflet-tooltip-right:before{left:0;margin-left:-12px;border-right-color:#fff}@media print{.leaflet-control{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f7f5f0}
+.hdr{background:#111;color:#fff;padding:13px 20px;display:flex;align-items:center;justify-content:space-between}
+.pub{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c9a84c}
+.ttl{font-size:13px;color:#bbb}
+.ctrl{background:#fff;border-bottom:1px solid #e2ddd5;padding:10px 20px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#888}
+.btn{padding:6px 15px;border-radius:3px;border:1.5px solid #ccc;background:#fff;color:#555;font-size:12px;font-weight:600;cursor:pointer;transition:all .12s}
+.btn:hover{border-color:#888;color:#111}
+.a1{background:#1b3a5e;border-color:#1b3a5e;color:#fff}
+.a2{background:#14452e;border-color:#14452e;color:#fff}
+.ab{background:#3a2566;border-color:#3a2566;color:#fff}
+#map{width:100%;height:520px}
+.lgd{background:#fff;border-top:1px solid #e2ddd5;padding:11px 20px;display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.lg{display:flex;flex-direction:column;gap:5px}
+.lh{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#aaa}
+.lr{display:flex;align-items:center;gap:7px;font-size:12px;color:#444;line-height:1.3}
+.ls{width:18px;height:10px;border-radius:2px;flex-shrink:0}
+.inf{background:#fff;border-top:1px solid #e2ddd5;padding:12px 20px;min-height:54px;display:flex;align-items:flex-start;gap:12px}
+.rnk{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:#14452e;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.inm{font-size:14px;font-weight:600;line-height:1.3;color:#1a1a1a}
+.igeo{font-size:10px;color:#aaa;font-family:monospace;margin-top:1px}
+.itg{margin-top:4px;display:flex;gap:5px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:3px;letter-spacing:.04em}
+.t1{background:#ddeeff;color:#1b3a5e}
+.t2{background:#d0f0e0;color:#14452e}
+.tm{background:#fff0cc;color:#7a5200}
+.tl{background:#f0f0f0;color:#777}
+.inote{font-size:12px;color:#555;margin-top:5px;line-height:1.55;max-width:640px}
+.iph{font-size:13px;color:#bbb;align-self:center}
+.src{padding:7px 20px;font-size:10px;color:#bbb;border-top:1px solid #ece9e3;background:#fff}
+.src a{color:#999}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <span class="pub">Building Salt Lake</span>
+  <span class="ttl">Opportunity Zone Comparison — Existing 1.0 vs. Proposed 2.0</span>
+</div>
+<div class="ctrl">
+  <span class="lbl">View:</span>
+  <button class="btn a1" id="b1" onclick="setMode('oz1')">Existing OZ 1.0</button>
+  <button class="btn" id="b2" onclick="setMode('oz2')">Proposed OZ 2.0</button>
+  <button class="btn" id="bb" onclick="setMode('both')">Overlay both</button>
+</div>
+<div id="map"></div>
+<div class="lgd" id="lgd"></div>
+<div class="inf" id="inf"><span class="iph">Click any shaded area for details</span></div>
+<div class="src">Source: SLC Dept. of Economic Development transmittal, May 29, 2026. Deadline for submission to GOED: June 10, 2026. New zones effective Jan. 1, 2027 through Dec. 31, 2036. Map by <a href="https://buildingsaltlake.com" target="_blank">Building Salt Lake</a>.</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var GJ={"type":"FeatureCollection","features":[{"type":"Feature","properties":{"GEOID":"49035102900","name":"Ballpark","oz1":true,"oz2_rank":1,"oz2_priority":"high","notes":"Top-ranked for OZ 2.0. MU-11 zoning along the 300 W Corridor allows heights to 125 ft and permits life sciences, R&D, and AI facilities by right. All four TRAX lines stop at Ballpark Station. Intersects three CRA project areas (Granary, W. Temple Gateway, State Street) and the 900 South Housing and Transit Reinvestment Zone."},"geometry":{"type":"Polygon","coordinates":[[[-111.9017,40.733],[-111.887,40.733],[-111.887,40.7194],[-111.893,40.7187],[-111.9017,40.7194],[-111.9017,40.733]]]}},{"type":"Feature","properties":{"GEOID":"49035102702","name":"Poplar Grove North / Power District","oz1":true,"oz2_rank":2,"oz2_priority":"high","notes":"Entitled through a development agreement supporting target industries and mixed use. Larry H. Miller Group has a long-term commitment to the Power District, including a potential Major League Baseball stadium. Two TRAX stops on North Temple provide direct access to the airport and downtown Olympic venues. North Temple CRA project area."},"geometry":{"type":"Polygon","coordinates":[[[-111.9274,40.771],[-111.9017,40.771],[-111.9017,40.7565],[-111.915,40.754],[-111.9274,40.7565],[-111.9274,40.771]]]}},{"type":"Feature","properties":{"GEOID":"49035113906","name":"NWQ / Great Salt Lake / Kennecott","oz1":true,"oz2_rank":3,"oz2_priority":"high","notes":"Thousands of acres of light industrial development potential in the Northwest Quadrant. Served by short-line and long-line freight rail. Adjacent to SLC International Airport. Significant infrastructure investment already completed. Not well-served by transit, but a major employment center."},"geometry":{"type":"Polygon","coordinates":[[[-112.12,40.81],[-111.96,40.81],[-111.96,40.77],[-112.0,40.76],[-112.12,40.76],[-112.12,40.81]]]}},{"type":"Feature","properties":{"GEOID":"49035102802","name":"Glendale","oz1":true,"oz2_rank":4,"oz2_priority":"high","notes":"Recently rezoned from M-1 to mixed use (MU-11, MU-6, MU-8), accessible for both startups and established companies. Included in four Wasatch Choice Vision centers. I-15 creates a transit barrier, and the area has some of SLC's last affordable light industrial space \u2014 a noted tradeoff."},"geometry":{"type":"Polygon","coordinates":[[[-111.9274,40.733],[-111.9017,40.733],[-111.9017,40.71],[-111.9274,40.71],[-111.9274,40.733]]]}},{"type":"Feature","properties":{"GEOID":"49035100600","name":"Fairpark","oz1":true,"oz2_rank":5,"oz2_priority":"high","notes":"Included in the original OZ 1.0 designation, which drove multifamily development. The Utah State Fair Park drew over 780,000 visitors in 2025. Large State of Utah and UFAIR Authority landholdings. Two TRAX stops on North Temple. Ranked lower due to R-1 single-family zoning dominating much of the tract."},"geometry":{"type":"Polygon","coordinates":[[[-111.915,40.787],[-111.889,40.787],[-111.889,40.771],[-111.9017,40.771],[-111.915,40.771],[-111.915,40.787]]]}},{"type":"Feature","properties":{"GEOID":"49035114700","name":"Rose Park / Jordan River / Northpoint","oz1":true,"oz2_rank":6,"oz2_priority":"high","notes":"Northpoint Area: city recently adopted a new plan and specific zoning to guide transition from agricultural to light industrial uses. Aerospace and defense companies are located along the 2200 W corridor to the south. Airport proximity aligns well with life sciences, FinTech, and aerospace & defense target industries."},"geometry":{"type":"Polygon","coordinates":[[[-112.02,40.81],[-111.915,40.81],[-111.915,40.787],[-111.96,40.78],[-112.02,40.78],[-112.02,40.81]]]}},{"type":"Feature","properties":{"GEOID":"49035102100","name":"Central City NW","oz1":true,"oz2_rank":7,"oz2_priority":"high","notes":"~80 acres, small but intensely zoned: MU-8, MU-11, and D-1 (unlimited height and density). Library TRAX station on-site; two blocks from Main Street stations. Eastern edge of the CBD, directly linked by transit to the U of U and the airport. Life Sciences, FinTech, and tech-related uses permitted by right."},"geometry":{"type":"Polygon","coordinates":[[[-111.896,40.7565],[-111.8762,40.7565],[-111.8762,40.747],[-111.887,40.747],[-111.896,40.747],[-111.896,40.7565]]]}},{"type":"Feature","properties":{"GEOID":"49035100306","name":"Airport East","oz1":true,"oz2_rank":null,"oz2_priority":"moderate","notes":"Moderate priority \u2014 not recommended for OZ 2.0 nomination. Constraints limit development potential relative to higher-ranked tracts."},"geometry":{"type":"Polygon","coordinates":[[[-111.96,40.787],[-111.915,40.787],[-111.915,40.771],[-111.96,40.771],[-111.96,40.787]]]}},{"type":"Feature","properties":{"GEOID":"49035101900","name":"Central City NE","oz1":true,"oz2_rank":null,"oz2_priority":"moderate","notes":"Moderate priority \u2014 not recommended for OZ 2.0 nomination."},"geometry":{"type":"Polygon","coordinates":[[[-111.8762,40.7565],[-111.8634,40.7565],[-111.8634,40.747],[-111.8762,40.747],[-111.8762,40.7565]]]}},{"type":"Feature","properties":{"GEOID":"49035101402","name":"University of Utah","oz1":true,"oz2_rank":null,"oz2_priority":"moderate","notes":"Moderate priority \u2014 not recommended. Benefits depend heavily on the U of U's decisions regarding its landholdings and the role of private partnerships. Could qualify depending on future institutional direction."},"geometry":{"type":"Polygon","coordinates":[[[-111.8634,40.766],[-111.835,40.766],[-111.835,40.747],[-111.8634,40.747],[-111.8634,40.766]]]}},{"type":"Feature","properties":{"GEOID":"49035100500","name":"Riverside","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended for OZ 2.0. High percentage of residential land limits redevelopment potential."},"geometry":{"type":"Polygon","coordinates":[[[-111.9017,40.7565],[-111.889,40.7565],[-111.889,40.7391],[-111.9017,40.7391],[-111.9017,40.7565]]]}},{"type":"Feature","properties":{"GEOID":"49035100800","name":"Temple Square","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority. Future development potential depends on LDS Church landowner decisions and private partnerships."},"geometry":{"type":"Polygon","coordinates":[[[-111.896,40.771],[-111.8762,40.771],[-111.8762,40.762],[-111.896,40.762],[-111.896,40.771]]]}},{"type":"Feature","properties":{"GEOID":"49035101401","name":"Veterans Administration","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended for OZ 2.0. Institutional land use constraints."},"geometry":{"type":"Polygon","coordinates":[[[-111.8634,40.747],[-111.835,40.747],[-111.835,40.738],[-111.8634,40.738],[-111.8634,40.747]]]}},{"type":"Feature","properties":{"GEOID":"49035101500","name":"East Central NE / Lower University North","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Predominantly residential with limited redevelopment opportunity."},"geometry":{"type":"Polygon","coordinates":[[[-111.8762,40.747],[-111.8634,40.747],[-111.8634,40.738],[-111.8762,40.738],[-111.8762,40.747]]]}},{"type":"Feature","properties":{"GEOID":"49035101600","name":"East Central SE / Lower University","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Predominantly residential with limited redevelopment opportunity."},"geometry":{"type":"Polygon","coordinates":[[[-111.8762,40.738],[-111.8634,40.738],[-111.8634,40.7282],[-111.8762,40.7282],[-111.8762,40.738]]]}},{"type":"Feature","properties":{"GEOID":"49035101700","name":"East Central NW","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Low-scale mixed-use zoning, mostly neighborhood-scale commercial."},"geometry":{"type":"Polygon","coordinates":[[[-111.896,40.747],[-111.8762,40.747],[-111.8762,40.738],[-111.896,40.738],[-111.896,40.747]]]}},{"type":"Feature","properties":{"GEOID":"49035101800","name":"East Central SW","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Limited redevelopment opportunity."},"geometry":{"type":"Polygon","coordinates":[[[-111.896,40.738],[-111.8762,40.738],[-111.8762,40.7282],[-111.896,40.7282],[-111.896,40.738]]]}},{"type":"Feature","properties":{"GEOID":"49035102000","name":"Central City DE / Trolley Square","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Predominantly developed as residential."},"geometry":{"type":"Polygon","coordinates":[[[-111.8762,40.7565],[-111.8634,40.7565],[-111.8634,40.747],[-111.8762,40.747],[-111.8762,40.7565]]]}},{"type":"Feature","properties":{"GEOID":"49035102300","name":"Central City SW / Library","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended."},"geometry":{"type":"Polygon","coordinates":[[[-111.896,40.747],[-111.8762,40.747],[-111.8762,40.738],[-111.896,40.738],[-111.896,40.747]]]}},{"type":"Feature","properties":{"GEOID":"49035102701","name":"Poplar Grove South","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended. Primarily residential land use."},"geometry":{"type":"Polygon","coordinates":[[[-111.9274,40.7391],[-111.9017,40.7391],[-111.9017,40.7194],[-111.9274,40.7194],[-111.9274,40.7391]]]}},{"type":"Feature","properties":{"GEOID":"49035111802","name":"Brickyard","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended for OZ 2.0."},"geometry":{"type":"Polygon","coordinates":[[[-111.8634,40.7194],[-111.835,40.7194],[-111.835,40.705],[-111.8634,40.705],[-111.8634,40.7194]]]}},{"type":"Feature","properties":{"GEOID":"49035100308","name":"Redwood Road / Jordan River","oz1":true,"oz2_rank":null,"oz2_priority":"low","notes":"Low priority \u2014 not recommended for OZ 2.0."},"geometry":{"type":"Polygon","coordinates":[[[-111.96,40.7565],[-111.9274,40.7565],[-111.9274,40.7391],[-111.96,40.7391],[-111.96,40.7565]]]}}]};
+
+var S={
+  oz1:{color:'#1b3a5e',weight:1.5,fillColor:'#4a8fd4',fillOpacity:.38,opacity:.9},
+  hi: {color:'#0d3d28',weight:2,fillColor:'#22a06b',fillOpacity:.55,opacity:1},
+  mod:{color:'#7a5200',weight:1.5,fillColor:'#e09b12',fillOpacity:.35,opacity:.9},
+  hid:{opacity:0,fillOpacity:0,weight:0}
+};
+
+var mode='oz1',map,layer;
+
+map=L.map('map').setView([40.763,-111.935],11);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{
+  attribution:'&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com">CARTO</a>',
+  maxZoom:19
+}).addTo(map);
+
+function sty(p,m){
+  var oz2=p.oz2_priority;
+  if(m==='oz1') return p.oz1?S.oz1:S.hid;
+  if(m==='oz2'){
+    if(oz2==='high') return S.hi;
+    if(oz2==='moderate') return S.mod;
+    return S.hid;
+  }
+  if(m==='both'){
+    if(p.oz1&&oz2==='high') return {color:'#3a2566',weight:2,fillColor:'#8060cc',fillOpacity:.5,opacity:1};
+    if(p.oz1) return {color:'#1b3a5e',weight:1,fillColor:'#4a8fd4',fillOpacity:.2,opacity:.7};
+    if(oz2==='high') return S.hi;
+    return S.hid;
+  }
+  return S.hid;
+}
+
+function buildLayer(){
+  if(layer) map.removeLayer(layer);
+  layer=L.geoJSON(GJ,{
+    style:function(f){return sty(f.properties,mode);},
+    onEachFeature:function(f,lyr){
+      var p=f.properties;
+      lyr.on('mouseover',function(){
+        var s=sty(p,mode);
+        if(s.fillOpacity===0) return;
+        lyr.setStyle(Object.assign({},s,{fillOpacity:Math.min(s.fillOpacity+.25,.9),weight:3}));
+      });
+      lyr.on('mouseout',function(){lyr.setStyle(sty(p,mode));});
+      lyr.on('click',function(){showInfo(p);});
+    }
+  }).addTo(map);
+}
+
+function showInfo(p){
+  var rnk=p.oz2_rank?'<div class="rnk">#'+p.oz2_rank+'</div>':'';
+  var t1=p.oz1?'<span class="tag t1">OZ 1.0</span>':'';
+  var t2=p.oz2_priority==='high'?'<span class="tag t2">PROPOSED OZ 2.0</span>':
+         p.oz2_priority==='moderate'?'<span class="tag tm">MODERATE PRIORITY</span>':
+         '<span class="tag tl">NOT RECOMMENDED</span>';
+  document.getElementById('inf').innerHTML=
+    rnk+'<div><div class="inm">'+p.name+'</div>'+
+    '<div class="igeo">GEOID: '+p.GEOID+'</div>'+
+    '<div class="itg">'+t1+t2+'</div>'+
+    '<div class="inote">'+p.notes+'</div></div>';
+}
+
+function setMode(m){
+  mode=m;
+  ['b1','b2','bb'].forEach(function(id){document.getElementById(id).className='btn';});
+  var cls=m==='oz1'?'a1':m==='oz2'?'a2':'ab';
+  document.getElementById(m==='oz1'?'b1':m==='oz2'?'b2':'bb').className='btn '+cls;
+  if(layer) layer.eachLayer(function(lyr){lyr.setStyle(sty(lyr.feature.properties,m));});
+  updateLegend(m);
+  document.getElementById('inf').innerHTML='<span class="iph">Click any shaded area for details</span>';
+}
+window.setMode=setMode;
+
+function updateLegend(m){
+  var el=document.getElementById('lgd');
+  if(m==='oz1'){
+    el.innerHTML='<div class="lg"><div class="lh">Existing OZ 1.0 — 22 eligible tracts</div>'+
+      '<div class="lr"><div class="ls" style="background:#4a8fd4;opacity:.7;border:1.5px solid #1b3a5e"></div>Designated under the 2017 Tax Cuts and Jobs Act — in effect through 2028</div></div>';
+  } else if(m==='oz2'){
+    el.innerHTML='<div class="lg"><div class="lh">Proposed OZ 2.0</div>'+
+      '<div class="lr"><div class="ls" style="background:#22a06b;border:2px solid #0d3d28"></div>High priority — 7 tracts recommended for nomination</div>'+
+      '<div class="lr"><div class="ls" style="background:#e09b12;opacity:.6;border:1.5px solid #7a5200"></div>Moderate priority — 3 tracts, not recommended</div></div>'+
+      '<div class="lg"><div class="lh">Timeline</div>'+
+      '<div class="lr" style="color:#888">Submit to GOED by <strong style="color:#555">June 10, 2026</strong>. Zones take effect Jan. 1, 2027 through Dec. 31, 2036.</div></div>';
+  } else {
+    el.innerHTML='<div class="lg"><div class="lh">Overlay</div>'+
+      '<div class="lr"><div class="ls" style="background:#8060cc;border:2px solid #3a2566"></div>In both OZ 1.0 and proposed OZ 2.0</div>'+
+      '<div class="lr"><div class="ls" style="background:#4a8fd4;opacity:.4;border:1px solid #1b3a5e"></div>OZ 1.0 only — not proposed for renewal</div></div>';
+  }
+}
+
+buildLayer();
+updateLegend('oz1');
+</script>
+</body>
+</html>
